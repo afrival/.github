@@ -8,6 +8,7 @@ An independent research initiative building an open benchmark for AI across Afri
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24658654-111316?style=flat-square)](https://doi.org/10.5281/zenodo.24658654)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Dataset-111316?style=flat-square)](https://huggingface.co/datasets/AfriVal/afrival-study-2026)
 [![X](https://img.shields.io/badge/X-%40AfriValAI-3C3F45?style=flat-square)](https://x.com/AfriValAI)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-AfriVal-3C3F45?style=flat-square)](https://www.linkedin.com/company/afrival/)
 
 ![None of the 28 AI models tested passed all four tests under African working conditions](https://raw.githubusercontent.com/afrival/afrival-study-2026/main/assets/field-plate-28-models.png)
 
