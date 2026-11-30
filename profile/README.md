@@ -16,6 +16,6 @@ An independent research initiative building an open benchmark for AI across Afri
 
 | What you want to do | Where to go |
 |---|---|
-| **Read the study** | [afrival.ai](https://afrival.ai) · [Essay (*Stress-Testing Frontier AI for Africa*)](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/) · [Working Paper (19 pp. PDF)](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/working-paper/afrival-working-paper-2026.pdf) |
+| **Read the study** | [afrival.ai](https://afrival.ai) · [Essay (*Stress-Testing Frontier AI for Africa*)](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/) · [Working Paper (v1.1, 20 pp. PDF)](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/working-paper/afrival-working-paper-2026.pdf) |
 | **Verify & test your model** | [`afrival/afrival-study-2026`](https://github.com/afrival/afrival-study-2026) (`python3 verify.py` in ~5s, zero pip installs · `python3 eval_open.py` on 54 open tasks) · [Hugging Face Dataset](https://huggingface.co/datasets/AfriVal/afrival-study-2026) |
 | **Partner on AfriVal 1.0** | Model submissions & evaluation methodology: **evals@afrival.ai** · Operators, labs, researchers & press: **hello@afrival.ai** · [Open an Inquiry](https://github.com/afrival/afrival-study-2026/issues/new/choose) |
