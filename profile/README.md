@@ -1,16 +1,20 @@
 # AfriVal
 
-**Advancing AI across Africa by measuring what actually works.**
+**Advancing AI across Africa by measuring what works.**
 
-An independent research initiative building an open benchmark for AI in Africa — evaluating frontier and open-weight models across local languages, SMS and USSD limits, voice calls, and real unit economics.
+An independent research initiative building an open benchmark for AI across African languages, SMS and USSD constraints, noisy phone calls, and real unit economics.
 
-### Current Open Study (29 November 2026)
+[![Site](https://img.shields.io/badge/Site-afrival.ai-A85600?style=flat-square)](https://afrival.ai)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24658654-111316?style=flat-square)](https://doi.org/10.5281/zenodo.24658654)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Dataset-111316?style=flat-square)](https://huggingface.co/datasets/AfriVal/afrival-study-2026)
+[![X](https://img.shields.io/badge/X-%40AfriValAI-3C3F45?style=flat-square)](https://x.com/AfriValAI)
 
-- **Website:** [afrival.ai](https://afrival.ai)
-- **Flagship Essay:** [*Stress-Testing Frontier AI for Africa*](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/) (Part 2 of [*Africa’s Hidden AI Bottleneck*](https://njenga.ai/writing/africa-ai-bottleneck/))
-- **Technical Working Paper (19 pages):** [*Stress-Testing Frontier AI for Africa: A Multi-Channel Study of 28 Models Across Languages, Voice, and Low-Cost Adaptation*](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/working-paper/) ([Download PDF](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/working-paper/afrival-working-paper-2026.pdf) · [Zenodo DOI `10.5281/zenodo.24658654`](https://doi.org/10.5281/zenodo.24658654))
-- **Open Replication Kit & Dataset (`v1.0.1`):** [GitHub (`afrival/afrival-study-2026`)](https://github.com/afrival/afrival-study-2026) · [Hugging Face (`AfriVal/afrival-study-2026`)](https://huggingface.co/datasets/AfriVal/afrival-study-2026) (MIT code · CC BY 4.0 open data)
+![None of the 28 AI models tested passed all four tests under African working conditions](https://raw.githubusercontent.com/afrival/afrival-study-2026/main/assets/field-plate-28-models.png)
 
-### Contact & Collaboration
+### Start Here
 
-Questions, errata, or collaboration on AfriVal 1.0: **hello@afrival.ai** · [X (`@AfriValAI`)](https://x.com/AfriValAI)
+| What you want to do | Where to go |
+|---|---|
+| **Read the study** | [afrival.ai](https://afrival.ai) · [Essay (*Stress-Testing Frontier AI for Africa*)](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/) · [Working Paper (19 pp. PDF)](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/working-paper/afrival-working-paper-2026.pdf) |
+| **Verify & test your model** | [`afrival/afrival-study-2026`](https://github.com/afrival/afrival-study-2026) (`python3 verify.py` in ~5s, zero pip installs · `python3 eval_open.py` on 54 open tasks) · [Hugging Face Dataset](https://huggingface.co/datasets/AfriVal/afrival-study-2026) |
+| **Partner on AfriVal 1.0** | Model submissions & evaluation methodology: **evals@afrival.ai** · Operators, labs, researchers & press: **hello@afrival.ai** · [Open an Inquiry](https://github.com/afrival/afrival-study-2026/issues/new/choose) |
