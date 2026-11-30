@@ -1,6 +1,4 @@
-# AfriVal
-
-**Advancing AI across Africa by measuring what works.**
+![AfriVal — Advancing AI across Africa by measuring what works.](https://raw.githubusercontent.com/afrival/.github/main/assets/afrival-signal-aperture-1600x400.png)
 
 An independent research initiative building an open benchmark for AI across African languages, SMS and USSD constraints, noisy phone calls, and real unit economics.
 
