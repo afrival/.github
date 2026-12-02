@@ -8,7 +8,7 @@ An independent research initiative building an open benchmark for AI across Afri
 [![X](https://img.shields.io/badge/X-%40AfriValAI-3C3F45?style=flat-square)](https://x.com/AfriValAI)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-AfriVal-3C3F45?style=flat-square)](https://www.linkedin.com/company/afrival/)
 
-![1 of 28 AI models passed all three tests under African working conditions. The one that passed text, local language, and phone calls was too slow for USSD.](https://raw.githubusercontent.com/afrival/afrival-study-2026/main/assets/field-plate-28-models.png)
+![1 of 29 AI models passed all three tests under African working conditions. The one that passed text, local language, and phone calls was too slow for USSD.](https://raw.githubusercontent.com/afrival/afrival-study-2026/main/assets/field-plate-29-models.png)
 
 ### Start Here
 
